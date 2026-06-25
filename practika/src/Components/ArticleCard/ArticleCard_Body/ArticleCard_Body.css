@@ -1,0 +1,26 @@
+.ArticleCard_Body {
+   display: flex;
+   flex-direction: column;
+   align-content: center;
+   align-items: center;
+   text-align:justify;
+   padding: 32px 0;
+   gap:20px;
+}
+
+.ArticleCard_Body h2 {
+   font-size: 24px;
+   font-weight: bold;
+}
+
+.ArticleCard_Body p {
+   font-size: 20px;
+}
+
+.ArticleCard_Picture {
+   width: 100%;
+   height: 388px;
+   object-fit: cover;
+   filter: drop-shadow(3px 3px 5px rgba(0, 4, 4, 0.25));
+
+}

@@ -1,0 +1,51 @@
+.NavigatorCard {
+  display: flex;
+  padding: 0.5rem 1.2rem;
+  margin: 1rem 0;
+  border-radius: 1rem;
+  width: 835px;
+  height: 150px;
+  justify-self: center;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  flex-direction: column;
+  background: linear-gradient(to top, #E3FFFE, #FFFFFF);
+  filter: drop-shadow(3px 3px 5px rgba(0, 4, 4, 0.5));
+  z-index: 1;
+
+}
+
+.NavigatorCard_Spheres {
+   display: flex;
+   padding: 12px;
+   flex-direction: row;
+   gap: 1rem;
+   justify-content: center;
+   padding: 0.5rem;
+   border: 1px #08060d;
+   
+}
+
+.NavigatorCard_Spheres span {
+   color: #4B74E5;
+}
+
+.NavigatorCard h3 {
+   padding: 10px;
+}
+
+hr {
+  background-color:#4B74E5;
+  height: 1px;
+  width: 100%;
+}
+
+.CategoryFilter {
+  display: flex;
+  padding: 10px;
+  align-self: flex-start;
+  color: #272727;
+  font-family:'Roboto', sans-serif;
+
+}

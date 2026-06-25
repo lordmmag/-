@@ -1,0 +1,73 @@
+.button {
+   height: 50px;
+   width: 170px;
+   border: 1px solid transparent;
+   border-radius: 20px;
+   background-origin: padding-box, border-box;
+   background-clip: padding-box, border-box;
+
+   cursor: pointer;
+   transition: all 0.3s;
+   font-weight: bold;
+   margin-right: 1rem;
+   filter: drop-shadow(3px 3px 5px rgba(0, 4, 4, 0.25));
+
+}
+
+.button p, a {
+   filter: drop-shadow(3px 3px 5px rgba(0, 4, 4, 0.25));
+   color: #fff;
+}
+
+.button:hover {
+   opacity: 0.8;
+}
+
+.button:active {
+   background: #3e6ae1;
+   color: #fff;
+}
+
+.SphereTagButton {
+   width: 180px;
+   height: 50px;
+}
+
+.ReadButton {
+   border: 1px solid transparent;
+   background: linear-gradient(to top, #41e744, #219128 50%, #FFFFFF) padding-box,
+               linear-gradient(to top, #00000000, #ffffff00) border-box; 
+}
+
+.InfoButton {
+   background: linear-gradient(to top, #53e9ee, #2A55E1 50%, #FFFFFF) padding-box,
+               linear-gradient(to top, #00000000, #ffffff00) border-box; 
+}
+
+.IconButton {
+   background: linear-gradient(to top, #565656, #939393 50%, #FFFFFF) padding-box,
+               linear-gradient(to top, #00000000, #ffffff00) border-box; 
+   width: 50px;
+   height: 50px;
+}
+
+.IconButton img {
+   width: 25px;
+   height: 25px;
+   object-fit: cover;
+}
+
+.IconButton.active {
+   background: linear-gradient(to top, #E50707, #883030 50%, #FFFFFF) padding-box,
+               linear-gradient(to top, #000000, #ffffff) border-box; 
+}
+
+.GlassButton {
+   background: linear-gradient(to top,rgba(255, 255, 255, 0),  rgba(255, 255, 255, 0.212)),
+            linear-gradient(to top, #2a55e1d7, #3b3b3b41 80%, #f1f1f1ce); 
+   background-clip: padding-box, border-box;
+   background-origin: padding-box, border-box;
+
+   height: 50px;
+   width: 50px;
+}

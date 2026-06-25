@@ -1,0 +1,70 @@
+.NewArticlePage {
+  display: flex;
+  flex-direction: column;
+  width: 100vw;
+  height: 100vh;
+  justify-content: center;
+  background: linear-gradient(to top, #40b9e9,  #2357DF, #5f8cfd);
+  
+}
+
+
+.ArticleForm {
+   display: flex;
+   flex-direction: column;
+   border-radius: 20px;
+   gap:15px;
+   width: 75%;
+   align-self: center;
+   padding: 20px;
+   margin: 20px;
+   background-color: white;
+   filter: drop-shadow(3px 3px 5px rgba(0, 4, 4, 0.25));
+}
+
+.ArticleForm-Header {
+   text-align: center;
+   align-self: center;
+   flex-direction: column;
+   gap: 15px;
+   font-size: 28px;
+   padding: 20px;
+}
+
+
+
+label, input, textarea {
+   font-size: 20px;
+   padding: 20px;
+}
+
+input, textarea {
+   background-color: rgb(235, 233, 233);
+}
+
+
+.NewArticle_Form, .NewArticle_Form div {
+   display: flex;
+   flex-direction: column;
+}
+
+.NewArticle_Form {
+   width: 100%;
+   padding: 30px;
+   align-items: start;
+   gap: 15px;
+}
+
+.NewArticle_Form div {
+   width: 100%;
+}
+
+.ArticleForm-Footer {
+   display: flex;
+   justify-content: center;
+   padding: 20px 0;
+}
+
+.ArticleForm-Footer Button {
+   width: 250px;
+}

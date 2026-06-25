@@ -1,0 +1,79 @@
+.ArticlePage_Canvas {
+  display: flex;
+  flex-direction: row;
+  gap:20px;
+  width: 1120px;
+  justify-self: center;
+  padding-top: 20px;
+}
+
+
+.Article_Canvas {
+   width: 835px;
+   margin: 15px 0;
+}
+
+.Article {
+   width: 100%;
+   background: linear-gradient(to top, #E3FFFE, #FFFFFF);
+   border-radius: 20px;
+   filter: drop-shadow(3px 3px 5px rgba(0, 4, 4, 0.5));
+}
+
+.Article_Container {
+   display: flex;
+   flex-direction: column;
+   padding: 30px 70px;
+   
+}
+
+.ArticleHeader_Container {
+   display: flex;
+   flex-direction: column;
+}
+
+.ArticleHeader_Tags {
+   padding: 10px 0;
+   gap: 15px;
+}
+
+.ArticleText_Container, .ArticleText_Container div {
+   display: flex;
+   flex-direction: column;
+   padding: 20px 0;
+}
+
+.ArticleText_Container h1 {
+   font-size: 28px;
+   font-weight: bold;
+}
+
+.ArticleText_Container div h2 {
+   font-size: 20px;
+   font-weight: bold;
+
+}
+
+.ArticleImage_Container img {
+   padding: 20px 0;
+   height: 400px;
+   object-fit: cover;
+}
+
+@media (max-width:1000px) {
+   .Suggestion_Canvas {
+      display: none;
+   }
+   .ArticlePage_Canvas {
+      justify-content: center;
+   }
+}
+
+@media (max-width:700px) {
+   .Article_Canvas {
+      width: 100%;
+   }
+   .ArticlePage_Canvas {
+      width: 100%;
+   }
+}

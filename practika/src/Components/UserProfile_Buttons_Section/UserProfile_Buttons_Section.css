@@ -1,0 +1,17 @@
+
+.UserProfile_Buttons_Section {
+  width: 362px;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  padding: 25px;
+  gap: 10px;
+  background: linear-gradient(to top, #E3FFFE, #FFFFFF);
+  border-radius: 20px;
+  filter: drop-shadow(3px 3px 5px rgba(0, 4, 4, 0.5));
+}
+
+.UserProfile_Buttons_Section Button {
+   width: 240px;
+}
+

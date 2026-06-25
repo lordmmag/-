@@ -1,0 +1,62 @@
+.MainPage_Canvas {
+  display: flex;
+  flex-direction: row;
+  gap:20px;
+  width: 1120px;
+  justify-self: center;
+  
+}
+
+.Canvas div {
+  display: flex;
+  
+}
+
+.ArticleCanvas {
+   display: flex;
+   flex-direction: column;
+   width: 835px;
+}
+
+@media (max-width: 900px) {
+  .MainPage_Canvas {
+    width: 100%;
+  }
+  .Suggestion_Canvas {
+    display: none;
+  }
+  .ArticleCanvas {
+    width: 700px;
+    justify-items: center;
+  }
+  .NavigatorCard {
+    width: 700px;
+
+  }
+}
+
+@media (max-width: 700px) {
+  .NavigatorCard {
+    width: 500px;
+    align-self: center;
+  }
+    .ArticlesScroller {
+    width: 500px;
+  }
+    .ArticleCanvas {
+    width: 500px;
+  }
+  .MainPage_Canvas {
+    justify-content: center;
+  }
+
+}
+
+@media (max-width: 500px) {
+  .NavigatorCard {
+    display: none;
+  }
+  .ArticlesScroller {
+    width: 400px;
+  }
+}

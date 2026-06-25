@@ -1,0 +1,99 @@
+header {
+  max-width: 100%;
+  width: 100%;
+  height: 100px;
+  display: flex;
+  padding: 0 2rem;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid #ccc;
+  background: linear-gradient(to top, #40b9e9,  #2357DF, #5f8cfd);
+  filter: drop-shadow(3px 3px 5px rgba(0, 4, 4, 0.25));
+}
+
+
+header div {
+  display: flex;
+}
+
+.HeaderContainer {
+  display: flex;
+  align-items: center;
+  width: 1120px;
+  justify-content: space-between;
+  padding-right: 25px;
+
+}
+
+.HeaderLogo {
+    gap: 5px;
+}
+
+.HeaderLogo div {
+  align-items: center;
+}
+
+.HeaderLogo div img {
+  height: 35px;
+  width: 50px;
+  object-fit: cover;
+}
+
+.HeaderLogo div p {
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+}
+
+.SearchButton {
+  height: 50px !important;
+  width: 50px !important;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+}
+
+.SearchButton img {
+  height: 30px;
+  width: 30px;
+  object-fit: cover;
+}
+
+@media (max-width: 1000px) {
+  .HeaderLogo_Text  {
+    display: none;
+  }
+  .HeaderContainer {
+    width: 100%;
+  }
+  .HeaderContainer Button {
+    width: 150px;
+  }
+  .SearchBar {
+    width: 300px;
+  }
+}
+
+@media (max-width: 800px) {
+    .HeaderContainer {
+    width: 100%;
+    justify-content: center;
+    gap: 15px;
+  }
+  .HeaderLogo_Text  {
+    display: none;
+  }
+  .HeaderContainer Button {
+    width: 100px;
+  }
+}
+
+@media (max-width: 500px) {
+  header {
+    width: 100%;
+  }
+  .MakeArticleButton {
+    display: none;
+  }
+
+}

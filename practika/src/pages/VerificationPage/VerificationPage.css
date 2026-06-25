@@ -1,0 +1,67 @@
+.VerificationPage_Body {
+   display: flex;
+   height: 100vh;
+   background: linear-gradient(to top, #40b9e9,  #2357DF, #5f8cfd);
+   justify-content: center;
+}
+
+.VerificationPage_Body form {
+   margin-top: 40px;
+}
+
+.Verification_Form {
+   display: flex;
+   flex-direction: column;
+   width: 545px;
+   height: 545px;
+   align-self: center;
+   justify-self: center;
+   margin-top: 10px;
+   border-radius: 20px;
+   background-color: white;
+   filter: drop-shadow(3px 3px 5px rgba(0, 4, 4, 0.25));
+}
+
+.Verification_Form_Header {
+   font-size: 24px;
+   text-align: center;
+   padding-top: 40px;
+   padding-bottom: 20px;
+}
+
+.Verification_Form_Body {
+   width: 360px;
+   align-self: center;
+}
+
+.Verification_Form_Body h2 {
+   font-size: 20px;
+   padding: 20px 0;
+}
+
+.Verification_Form_Body input {
+   width: 360px;
+   height: 50px;
+   border-radius: 20px;
+   background: linear-gradient(to top, #BED6D5, white);
+   padding: 10px 10px;
+   font-size: 18px;
+}
+
+.Verification_Form_Footer {
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+   align-items: center;
+   padding: 40px 0;
+}
+
+.Verification_Form_Footer Button {
+   width: 170px;
+}
+
+@media (max-width: 700px) {
+   .Verification_Form {
+      width: 150%;
+   }
+}

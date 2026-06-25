@@ -1,0 +1,46 @@
+.UserCabinet_Canvas {
+  display: flex;
+  flex-direction: row;
+  gap:15px;
+  width: 1120px;
+  justify-self: center;
+  padding-top: 20px;
+}
+
+.Canvas div {
+  display: flex;
+}
+
+.UserCabinet_First_Canvas {
+  display: flex;
+  flex-direction: column;
+  width: 362px;
+  gap:15px
+}
+
+.UserCabinet_Article_Canvas {
+  display: flex;
+  flex-direction: column;
+  width: 700px;
+  background: linear-gradient(to top, #E3FFFE, #FFFFFF);
+  border-radius: 20px;
+  filter: drop-shadow(3px 3px 5px rgba(0, 4, 4, 0.5));
+  padding: 20px;
+}
+
+
+.UserCabinet_Article_Canvas h2 {
+  font-size: 20px;
+  padding-top: 10px;
+  padding-bottom: 20px;
+}
+
+@media (max-width: 1000px) {
+  .UserCabinet_Canvas {
+    width: 90%;
+    justify-content: center;
+  }
+  .UserCabinet_First_Canvas {
+    display: none;
+  }
+}

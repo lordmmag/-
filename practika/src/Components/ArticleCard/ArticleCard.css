@@ -1,0 +1,28 @@
+
+.ArticleCard {
+  display: flex;
+  margin: 1rem;
+  border-radius: 1rem;
+  width: 100%;
+  align-self: center;  
+  justify-self: center;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  flex-direction: column;
+  background: linear-gradient(to top, #E3FFFE, #FFFFFF);
+  filter: drop-shadow(3px 3px 5px rgba(0, 4, 4, 0.5));
+
+}
+
+.ArticleCard_Container {
+  width: 90%;
+  padding: 30px 0;
+  flex-direction: column;
+}
+
+@media (max-width: 500px) {
+  .ArticleCard_Container {
+    width: 360px;
+  }
+}
